@@ -74,9 +74,3 @@ python skills/motion-reels/scripts/reel.py render harbor --out final.mp4
 ```
 
 The output is 1080 Ã— 1920 at 30 fps in H.264 with an AAC track. Illustrated scenes render at delivery size. The 3D engine captures at 720 Ã— 1280 and upscales with Lanczos. The generated projects run JavaScript and Python locally. Only open trusted project code.
-
-## Credits and scope
-
-This independent Codex adaptation builds on [Artem Novitckiiâ€™s Claude Animation Skills](https://github.com/artemnovitckii/claude-animation-skills/tree/e225238a715e5533c0c8f1579eb159a2b849760a), used under the [MIT license](LICENSE). It uses the two upstream engines for narrated reels.
-
-The Codex workflow, project commands, new demonstrations, audio cue controls, Windows path handling and verification steps are specific to this adaptation. The repository contains no private recordings, model weights, API keys or bundled Node installations. [Third-party notices](THIRD_PARTY.md) list dependency and font sources.
