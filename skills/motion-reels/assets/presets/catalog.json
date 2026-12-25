@@ -1,0 +1,272 @@
+{
+  "wildlife": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "Forest encounters, a field biologist and a magnified close-up",
+    "cuts": [
+      0.0,
+      4.16,
+      7.2,
+      10.96,
+      13.76,
+      18.24,
+      22.4,
+      24.8,
+      30.4,
+      34.64
+    ],
+    "coastlines": false
+  },
+  "treasure": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "Metal detectors, falling coins and a chest reveal",
+    "cuts": [
+      0.0,
+      2.64,
+      6.8,
+      11.52,
+      14.48,
+      18.027,
+      20.32,
+      25.92,
+      31.36,
+      35.92
+    ],
+    "coastlines": false
+  },
+  "instant-photo": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A family snapshot, a darkroom and a developing print",
+    "cuts": [
+      0.0,
+      4.8,
+      9.44,
+      12.32,
+      14.64,
+      18.4,
+      21.52,
+      26.8,
+      31.92,
+      35.76
+    ],
+    "coastlines": false
+  },
+  "pompeii": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A volcanic eruption, an opening wardrobe and ancient jewelry",
+    "cuts": [
+      0.0,
+      3.2,
+      6.56,
+      10.56,
+      12.8,
+      18.48,
+      22.32,
+      27.28,
+      31.52,
+      34.24
+    ],
+    "coastlines": false
+  },
+  "ballpark": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A backyard raccoon, phone footage and a stadium screen",
+    "cuts": [
+      0.0,
+      2.24,
+      5.44,
+      8.08,
+      12.8,
+      17.04,
+      22.56,
+      25.2,
+      28.24,
+      32.88
+    ],
+    "coastlines": false
+  },
+  "monkey": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A baby monkey, a plush toy and a reunion with the troop",
+    "cuts": [
+      0.0,
+      2.72,
+      6.56,
+      11.68,
+      14.08,
+      16.72,
+      20.56,
+      25.28,
+      29.44,
+      35.28
+    ],
+    "coastlines": false
+  },
+  "gallery": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A hidden landscape, a gilded frame and a museum wall",
+    "cuts": [
+      0.0,
+      3.2,
+      6.8,
+      9.44,
+      13.12,
+      16.32,
+      20.187,
+      24.72,
+      29.44,
+      34.64
+    ],
+    "coastlines": false
+  },
+  "salvage": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A shipwreck, unusual cargo and a clue stamped on porcelain",
+    "cuts": [
+      0.0,
+      2.88,
+      6.64,
+      10.88,
+      16.0,
+      19.2,
+      23.6,
+      26.72,
+      32.24,
+      34.56
+    ],
+    "coastlines": false
+  },
+  "skyline": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "Steel beams, a camera crew and a city far below",
+    "cuts": [
+      0.0,
+      3.2,
+      6.32,
+      8.56,
+      10.96,
+      15.68,
+      19.04,
+      25.84,
+      31.04,
+      34.8
+    ],
+    "coastlines": false
+  },
+  "deep-sea": {
+    "engine": "ink",
+    "scene": "web/shots.js",
+    "description": "A descending camera, a passing shark and polar wildlife",
+    "cuts": [
+      0.0,
+      3.92,
+      7.28,
+      10.8,
+      13.68,
+      19.2,
+      23.76,
+      28.56,
+      31.36,
+      35.12
+    ],
+    "coastlines": false
+  },
+  "antimatter": {
+    "engine": "orbit",
+    "scene": "src/shots.js",
+    "description": "A rotating particle trap, glowing charges and a moving truck",
+    "cuts": [
+      0.0,
+      3.84,
+      6.48,
+      10.4,
+      13.92,
+      16.88,
+      21.36,
+      25.2,
+      28.96,
+      33.52
+    ],
+    "coastlines": false
+  },
+  "orion": {
+    "engine": "orbit",
+    "scene": "src/shots.js",
+    "description": "A lunar flyby, radio signals and a tracking dish",
+    "cuts": [
+      0.0,
+      4.0,
+      7.44,
+      12.4,
+      16.24,
+      20.16,
+      23.68,
+      28.96,
+      33.2,
+      36.16
+    ],
+    "coastlines": true
+  },
+  "shipwreck": {
+    "engine": "orbit",
+    "scene": "src/shots.js",
+    "description": "Seabed pottery, a 3D inspection and a sailing vessel",
+    "cuts": [
+      0.0,
+      4.4,
+      6.48,
+      11.2,
+      14.0,
+      16.8,
+      20.8,
+      24.32,
+      28.4,
+      34.96
+    ],
+    "coastlines": false
+  },
+  "pacific": {
+    "engine": "orbit",
+    "scene": "src/shots.js",
+    "description": "A cup of tea, animated winds and a rotating globe",
+    "cuts": [
+      0.0,
+      3.04,
+      6.32,
+      9.44,
+      12.16,
+      15.6,
+      20.0,
+      25.44,
+      29.44,
+      33.6
+    ],
+    "coastlines": true
+  },
+  "eclipse": {
+    "engine": "orbit",
+    "scene": "src/shots.js",
+    "description": "A coin experiment, an orbiting spacecraft and a glowing corona",
+    "cuts": [
+      0.0,
+      2.88,
+      6.16,
+      11.36,
+      12.88,
+      17.92,
+      21.68,
+      25.12,
+      29.2,
+      34.88
+    ],
+    "coastlines": true
+  }
+}

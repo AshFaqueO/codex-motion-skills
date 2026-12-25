@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Reels"
+  short_description: "Create vertical shorts with 15 illustrated and 3D presets"
+  default_prompt: "Use $motion-reels to select a style for my brief, preview key shots, and render a vertical MP4."
